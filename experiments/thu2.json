@@ -1,0 +1,10 @@
+{
+  "note": "Giảm ảnh mô phỏng từ 200 xuống 100 để kiểm tra xem tỷ lệ thật/mô phỏng cân bằng hơn có giúp AP50 thật tăng thêm không.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
